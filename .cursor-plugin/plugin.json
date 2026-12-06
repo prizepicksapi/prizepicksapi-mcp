@@ -1,0 +1,20 @@
+{
+  "name": "prizepicksapi-mcp",
+  "displayName": "PrizePicks API",
+  "version": "0.1.0",
+  "description": "Unofficial PrizePicks data from prizepicksapi.com: current lines with goblin and demon tiers, line history and graded results. Not affiliated with PrizePicks.",
+  "author": {
+    "name": "PrizePicks API",
+    "url": "https://prizepicksapi.com"
+  },
+  "homepage": "https://prizepicksapi.com",
+  "repository": "https://github.com/prizepicksapi/prizepicksapi-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "prizepicks",
+    "player-props",
+    "dfs"
+  ],
+  "logo": "assets/logo.png"
+}
