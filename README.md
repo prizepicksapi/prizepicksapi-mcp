@@ -1,5 +1,7 @@
 # PrizePicks MCP server: prizepicksapi-mcp
 
+[![prizepicksapi/prizepicksapi-mcp MCP server](https://glama.ai/mcp/servers/prizepicksapi/prizepicksapi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/prizepicksapi/prizepicksapi-mcp)
+
 A PrizePicks MCP server for Claude, Cursor, Codex and any MCP client. Ask an AI agent for current PrizePicks lines, line moves and graded results; it answers from live data through prizepicksapi.com instead of guessing.
 
 [Website](https://prizepicksapi.com/?utm_source=github&utm_medium=readme&utm_campaign=prizepicksapi-mcp) | [Docs](https://prizepicksapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=prizepicksapi-mcp) | [Free API key](https://prizepicksapi.com/sign-up?utm_source=github&utm_medium=readme&utm_campaign=prizepicksapi-mcp) | [Pricing](https://prizepicksapi.com/pricing?utm_source=github&utm_medium=readme&utm_campaign=prizepicksapi-mcp) | [All SDKs](https://prizepicksapi.com/sdks?utm_source=github&utm_medium=readme&utm_campaign=prizepicksapi-mcp)
